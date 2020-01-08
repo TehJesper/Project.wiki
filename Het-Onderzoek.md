@@ -1,4 +1,5 @@
 **Onderzoek:**
+
 Wat is onze doelgroep voor dit spel? Wat gaat er om in hun dagelijks leven? Wat is er momenteel een hot topic voor hun?
 
 De doelgroep is groep 7 en 8, dus een jaar of 10 tot 12. Dit zorgt er voor dat het nog voor een jongere doelgroep gemaakt mag worden, wat het wat makkelijker maakt doordat zij meestal geinteresseerd zijn in een leuk spel. Daarnaast zorgt dit er ook voor dat het spel wat speelser moet zijn in de zin van dat er niet te veel tekst is, maar meer iets wat zij leuk zouden vinden om te doen, wat daarnaast ook nog een onderliggende bootschap heeft die samen met de leraar uitgelegd kan worden.
