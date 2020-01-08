@@ -1,1 +1,7 @@
-Onderzoek:
+**Onderzoek:**
+Wat is onze doelgroep voor dit spel? Wat gaat er om in hun dagelijks leven? Wat is er momenteel een hot topic voor hun?
+
+De doelgroep is groep 7 en 8, dus een jaar of 10 tot 12. Dit zorgt er voor dat het nog voor een jongere doelgroep gemaakt mag worden, wat het wat makkelijker maakt doordat zij meestal geinteresseerd zijn in een leuk spel. Daarnaast zorgt dit er ook voor dat het spel wat speelser moet zijn in de zin van dat er niet te veel tekst is, maar meer iets wat zij leuk zouden vinden om te doen, wat daarnaast ook nog een onderliggende bootschap heeft die samen met de leraar uitgelegd kan worden.
+
+Wat gaat er vooral om in het leven van iemand die 10 tot 12 is? Er is een grote kans dat deze kinderen voor het eerst hun eigen telefoon krijgen. Dit zorgt er voor dat social media een grote impact heeft op hun dagelijks leven. Ze weten niet goed hoe het werkt, ook weten ze nog niet goed wat wel en wat niet kan en/of mag. Daarnaast zijn ze ook nog heel beinvloedbaar door andere personen en de grote hoeveelbaarheid aan informatie die beschikbaar. Dus social media is vooral waar ze zich mee bezighouden, maar wat zijn dan de hot topics van de dag. Tik Tok!, de app die nog steeds popular is onder de jongeren. Daarnaast is Fortnite nog steeds een van de meer populairdere games onder de jongeren samen met Minecraft. Youtube is daarnaast ook nog een van de meer gebruikte apps onder jongeren als het gaat om het benuttigen van een video.
+Om het wat makkelijker weer te geven, de leeftijd van de doelgroep is 10 tot 12, Tik Tok is helemaal het ding en Fornite wordt nog steeds gespeeld.
