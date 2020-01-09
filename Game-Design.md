@@ -1,4 +1,5 @@
 **Game Design:**
+
 Met als onderwerp identiteitshack gingen we al snel aan de slag. De eerste stap bij ieder goed project is om te brainstormen over een idee. 
 
 Bij ons waren we het er al snel over eens dat we een knock-off social media site zouden maken met daarop een bespeelbaar spel. De inhoud van het spel was nog niet duidelijk, maar wel was het duidelijk dat het een element met vragen zou moeten bevatten. Dit was dus in meerdere manieren mogelijk, in een platformer hadden de vragen ervoor kunnen zorgen dat het volgende deel open gaat. Een Trivia game spreekt voor zichzelf.
